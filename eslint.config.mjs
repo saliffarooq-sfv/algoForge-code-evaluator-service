@@ -7,7 +7,12 @@ import simpleImportSort from "eslint-plugin-simple-import-sort";
 
 
 export default defineConfig([
-  globalIgnores(["dist/**", "build/**", "coverage/**", "node_modules/**"]),
+  globalIgnores(["dist/**", "build/**", "coverage/**", "node_modules/**", "dist/**",
+  "build/**",
+  "coverage/**",
+  "node_modules/**",
+  ".env",
+  ".env.*",]),
 
   eslint.configs.recommended,
   ...tseslint.configs.recommended,
