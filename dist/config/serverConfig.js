@@ -6,6 +6,6 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const dotenv_1 = __importDefault(require("dotenv"));
 dotenv_1.default.config();
 exports.default = {
-    PORT: process.env.PORT || 3000
+    PORT: process.env.PORT || 3000,
 };
 //# sourceMappingURL=serverConfig.js.map

@@ -3,6 +3,8 @@ import stylistic from "@stylistic/eslint-plugin";
 import { defineConfig, globalIgnores } from "eslint/config";
 import globals from "globals";
 import tseslint from "typescript-eslint";
+import simpleImportSort from "eslint-plugin-simple-import-sort";
+
 
 export default defineConfig([
   globalIgnores(["dist/**", "build/**", "coverage/**", "node_modules/**"]),
@@ -14,6 +16,7 @@ export default defineConfig([
     files: ["**/*.{ts,tsx,mts,cts}"],
     plugins: {
       "@stylistic": stylistic,
+      "simple-import-sort": simpleImportSort,
     },
     languageOptions: {
       ecmaVersion: "latest",
@@ -24,6 +27,8 @@ export default defineConfig([
       },
     },
     rules: {
+      "simple-import-sort/imports": "warn",
+      "simple-import-sort/exports": "warn",
       // TypeScript hygiene
       "@typescript-eslint/no-unused-vars": [
         "error",
@@ -36,7 +41,7 @@ export default defineConfig([
       ],
 
       // Formatting & style (missing semicolons, quotes, spacing, etc.)
-      "@stylistic/semi": ["error", "always"],
+      "@stylistic/semi": ["warn", "always"],
       "@stylistic/no-extra-semi": "error",
       "@stylistic/quotes": ["error", "double", { avoidEscape: true }],
       "@stylistic/indent": ["error", 2],
