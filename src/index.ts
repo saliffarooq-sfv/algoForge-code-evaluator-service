@@ -11,4 +11,5 @@ app.use("/api", apirouter);
 
 app.listen(serverConfig.PORT, () =>{
   console.log(`Server started at Port ${serverConfig.PORT}`);
+
 });

@@ -1,1 +1,0 @@
-{"version":3,"file":"pingController.js","sourceRoot":"","sources":["../../src/controllers/pingController.ts"],"names":[],"mappings":";;;AAEO,MAAM,SAAS,GAAG,CAAC,GAAY,EAAE,GAAa,EAAE,EAAE;IACvD,OAAO,GAAG,CAAC,MAAM,CAAC,GAAG,CAAC,CAAC,IAAI,CAAC;QAC1B,OAAO,EAAE,eAAe;KACzB,CAAC,CAAC;AACL,CAAC,CAAC;AAJW,QAAA,SAAS,aAIpB"}
