@@ -1,8 +1,8 @@
 import express from "express";
 
 import { addSubmission } from "../../controllers/submissionController";
-import { vaidate } from "../../validators/zodValidator";
 import { createSubmissionZodSchema } from "../../DTOs/CreateSubmissionDTO";
+import { vaidate } from "../../validators/zodValidator";
 
 const submissionRouter = express.Router();
 

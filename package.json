@@ -30,9 +30,11 @@
   "dependencies": {
     "@bull-board/api": "^9.14.0",
     "@bull-board/express": "^9.14.0",
+    "@types/dockerode": "^4.0.2",
     "@types/ioredis": "^4.28.10",
     "bullmq": "^6.7.13",
     "concurrently": "^10.1.0",
+    "dockerode": "^5.0.1",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "ioredis": "^6.1.1",
