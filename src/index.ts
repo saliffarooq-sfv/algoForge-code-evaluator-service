@@ -3,6 +3,7 @@ import express from "express";
 
 import serverAdapter from "./config/bullBoardConfig";
 import serverConfig from "./config/serverConfig";
+import { runJava } from "./containers/runJavaDocker";
 import { runPython } from "./containers/runPythonDocker";
 import apirouter from "./routes";
 import SampleWorker from "./workers/SampleWorker";
@@ -24,4 +25,14 @@ app.listen(serverConfig.PORT, () => {
   SampleWorker("sampleQueue");
 
   runPython("x = input()\nprint(x)", "42");
+
+  const javaCode = `import java.util.Scanner;
+public class Main {
+  public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int x = sc.nextInt();
+    System.out.println("Java output: " + x);
+  }
+}`;
+  runJava(javaCode, "42");
 });
