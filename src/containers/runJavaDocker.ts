@@ -35,17 +35,18 @@ export async function runJava(code: string, inputTestCases: string = "") {
     rawBufferLogs.push(chunk);
   });
 
-  await new Promise((res) => {
+  const Response = await new Promise((res) => {
     loggerStream.on("end", () => {
       console.log(rawBufferLogs);
       const completeBuffer = Buffer.concat(rawBufferLogs);
       const decodedStream = decodeDockerStreamOutput(completeBuffer);
       console.log(decodedStream);
-      res(decodeDockerStreamOutput);
+      res(decodedStream);
     });
   });
 
   await javadockerconatiner.remove();
+  return Response;
 
 }
 
